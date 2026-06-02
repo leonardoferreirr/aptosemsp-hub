@@ -3,8 +3,10 @@
   "buildCommand": null,
   "installCommand": null,
   "outputDirectory": ".",
+  "redirects": [
+    { "source": "/today", "destination": "/today/", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/today", "destination": "https://lpcanopus.vercel.app" },
     { "source": "/today/", "destination": "https://lpcanopus.vercel.app" },
     { "source": "/today/:path*", "destination": "https://lpcanopus.vercel.app/:path*" }
   ]
