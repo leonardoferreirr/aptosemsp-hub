@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/today", "destination": "https://lpcanopus.vercel.app" },
+    { "source": "/today/", "destination": "https://lpcanopus.vercel.app" },
+    { "source": "/today/:path*", "destination": "https://lpcanopus.vercel.app/:path*" }
+  ]
+}
